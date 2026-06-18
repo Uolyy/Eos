@@ -1,0 +1,547 @@
+body {
+    align-items: flex-start;
+    padding: 0;
+}
+
+.mobile-container {
+    max-width: 1366px;
+    overflow-x: visible;
+    box-shadow: none;
+}
+
+.hero-block,
+.section {
+    min-height: 100vh;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: transparent;
+}
+
+.header.on-purple .nav {
+    color: #ffffff;
+    border-bottom-color: #ffffff;
+}
+
+.header.on-purple .logo {
+    color: #ffffff;
+}
+
+.section h2,
+.section h3,
+.section p,
+.section .ritual-content > p,
+.section .challenge-left p,
+.section .section-community p,
+.hero-block .hero-title-top,
+.hero-block .hero-title-bottom {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.section .arc-item {
+    opacity: 0;
+    transform: translateX(40px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.section.active h2,
+.section.active h3,
+.section.active p,
+.section.active .ritual-content > p,
+.section.active .challenge-left p,
+.section.active .section-community p,
+.hero-block.active .hero-title-top,
+.hero-block.active .hero-title-bottom {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section.active .arc-item {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.section.active h2 { transition-delay: 0.15s; }
+.section.active h3 { transition-delay: 0.25s; }
+.section.active p:nth-of-type(1) { transition-delay: 0.35s; }
+.section.active p:nth-of-type(2) { transition-delay: 0.45s; }
+.section.active p:nth-of-type(3) { transition-delay: 0.55s; }
+.section.active .arc-item:nth-child(1) { transition-delay: 0.35s; }
+.section.active .arc-item:nth-child(2) { transition-delay: 0.45s; }
+.section.active .arc-item:nth-child(3) { transition-delay: 0.55s; }
+.section.active .arc-item:nth-child(4) { transition-delay: 0.65s; }
+.hero-block.active .hero-title-top { transition-delay: 0.15s; }
+.hero-block.active .hero-title-bottom { transition-delay: 0.45s; }
+
+.nav span:not(.logo) {
+    transition: opacity 0.25s ease, color 0.25s ease;
+    cursor: pointer;
+}
+.nav span:not(.logo):hover {
+    opacity: 0.7;
+}
+.nav span:not(.logo):active {
+    opacity: 0.4;
+    transform: scale(0.95);
+}
+
+.btn-download {
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+.btn-download:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+.btn-download:active {
+    transform: scale(0.95);
+}
+.footer a, .download-col a {
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.footer a:hover, .download-col a:hover {
+    opacity: 0.7;
+}
+.footer a:active, .download-col a:active {
+    opacity: 0.4;
+    transform: scale(0.95);
+}
+
+.section {
+    padding: 120px calc((100% - 1136px) / 2);
+}
+
+h2 {
+    font-size: 120px;
+    margin-bottom: 60px;
+}
+
+h3 {
+    font-size: 48px;
+    margin-bottom: 40px;
+    max-width: 670px;
+}
+
+p {
+    font-size: 24px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.desktop-only {
+    display: block;
+}
+
+.header {
+    max-width: 1136px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.nav {
+    width: 100%;
+    font-size: 24px;
+    gap: 40px;
+    margin-bottom: 0;
+}
+
+.logo {
+    font-size: 40px;
+}
+
+.hero-block {
+    max-width: 1136px;
+    margin: 0 auto;
+    position: relative;
+    padding: 100px 0 150px;
+    background-color: #ffffff;
+}
+
+.hero-title-top,
+.hero-title-bottom {
+    position: absolute;
+    font-size: 40px;
+    width: auto;
+}
+
+.hero-title-top {
+    left: 0;
+    text-align: left;
+}
+
+.hero-title-bottom {
+    right: 0;
+    text-align: right;
+}
+
+.logo-circle-purple,
+.logo-circle-white {
+    width: 600px;
+    height: 600px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+}
+
+.logo-text,
+.logo-text-purple {
+    font-size: 220px;
+    transition: opacity 0.3s ease-out;
+}
+
+.section-about p:nth-of-type(1) {
+    max-width: 800px;
+}
+
+.section-about p:nth-of-type(2),
+.section-about p:nth-of-type(3) {
+    max-width: 1136px;
+}
+
+.section-stats p,
+.section-development p {
+    max-width: 600px;
+}
+
+.section-community p,
+.section-challenges p {
+    max-width: 500px;
+}
+
+.section:last-of-type p:first-of-type {
+    max-width: 600px;
+}
+
+.section-rituals p:first-of-type {
+    max-width: 380px;
+}
+
+.section-stats,
+.section-development {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.section-stats h2.desktop-only,
+.section-development h2.desktop-only {
+    width: 100%;
+}
+
+.section-stats .stats-text,
+.section-development .stats-text {
+    flex-shrink: 0;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 340px;
+}
+
+.section-stats .arc-diagram-container,
+.section-development .arc-diagram-container {
+    margin-left: auto;
+    margin-top: 0;
+    flex-shrink: 0;
+    width: 500px;
+}
+
+.arc-diagram-container {
+    height: auto;
+    margin-top: 55px;
+}
+
+.arc-line {
+    width: 95px;
+    height: auto;
+}
+
+.arc-reverse .arc-line {
+    right: -38px;
+}
+
+.arc-points {
+    font-size: 30px;
+    white-space: nowrap;
+}
+
+.arc-item {
+    white-space: nowrap;
+}
+
+.dot {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+}
+
+.item-1 { top: 10px;  left: 19px; }
+.item-2 { top: 95px;  left: 71px; }
+.item-3 { top: 200px; left: 71px; }
+.item-4 { top: 285px; left: 19px; }
+
+.arc-reverse .item-1 { right: 10px; }
+.arc-reverse .item-2 { right: 67px; }
+.arc-reverse .item-3 { right: 71px; }
+.arc-reverse .item-4 { right: 14px; }
+
+.ritual-content {
+    display: flex;
+    align-items: flex-start;
+}
+
+.ritual-content > p {
+    flex-shrink: 0;
+    max-width: 380px;
+}
+
+.ritual-cards {
+    position: relative;
+    flex-shrink: 0;
+    width: 480px;
+    height: 440px;
+    margin-top: 0;
+    margin-left: 80px;
+}
+
+.ritual-card {
+    width: 270px;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+.ritual-card.center {
+    width: 320px;
+    position: relative;
+    z-index: 3;
+}
+
+.ritual-card.left {
+    position: absolute;
+    left: -10px;
+    top: 10px;
+    z-index: 1;
+    opacity: 0.5;
+    width: 270px;
+}
+
+.ritual-card.right {
+    position: absolute;
+    right: -10px;
+    top: 10px;
+    z-index: 2;
+    opacity: 0.5;
+    width: 270px;
+}
+
+.section-challenges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.challenge-left {
+    flex-shrink: 0;
+    max-width: 500px;
+    margin-right: 36px;
+}
+
+.challenges-diagram {
+    height: 480px;
+    flex-shrink: 0;
+    top: 48px;
+    width: 320px;
+    overflow: visible;
+}
+
+.challenge-arc-img {
+    height: 450px;
+    padding-left: 56px;
+}
+
+.challenge-nodes {
+    width: 116px;
+    height: 450px;
+}
+
+.node-1, .node-5 { width: 48px;  height: 48px; }
+.node-2, .node-4 { width: 66px;  height: 66px; }
+.node-3          { width: 116px; height: 116px; }
+
+.node-1 { top: -10px; left: 172px; }
+.node-2 { top: 38px;  left: 86px; }
+.node-3 { top: 160px; left: 10px; }
+.node-4 { top: 340px; left: 86px; }
+.node-5 { top: 410px; left: 172px; }
+
+.node {
+    transition: all 0.55s cubic-bezier(0.33, 0, 0.2, 1);
+}
+
+.challenge-cards {
+    position: absolute;
+    left: 190px;
+    right: -56px;
+    top: 114px;
+    width: 480px;
+}
+
+.call {
+    position: absolute;
+    object-fit: cover;
+    width: 100%;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.call.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.call-3 { top: 0; right: 0; }
+
+.section-community {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.section-community h2 {
+    width: 100%;
+    margin-bottom: 56px;
+}
+
+.section-community p {
+    flex-shrink: 0;
+    max-width: 500px;
+}
+
+.community-circle-container {
+    width: 480px;
+    height: 480px;
+    margin: 0 0 18px auto;
+}
+
+.main-circle-line {
+    border-width: 5px;
+}
+
+.avatar {
+    animation: avatarPulse 3s ease-in-out infinite;
+}
+
+.avatar:nth-child(2) { animation-delay: 0.5s; }
+.avatar:nth-child(3) { animation-delay: 1.0s; }
+.avatar:nth-child(4) { animation-delay: 1.5s; }
+.avatar:nth-child(5) { animation-delay: 2.0s; }
+.avatar:nth-child(6) { animation-delay: 2.5s; }
+.avatar:nth-child(7) { animation-delay: 3.0s; }
+
+@keyframes avatarPulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.15); }
+}
+
+.av-1 { width: 114px; height: 114px; }
+.av-2 { width: 100px; height: 100px; }
+.av-3 { width: 86px;  height: 86px; }
+.av-4 { width: 114px; height: 114px; }
+.av-5 { width: 86px;  height: 86px; }
+.av-6 { width: 100px; height: 100px; }
+
+.download-row {
+    display: flex;
+    gap: 240px;
+    align-items: flex-start;
+}
+
+.download-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.btn-download {
+    font-size: 26px;
+    padding: 16px;
+    border-radius: 36px;
+    gap: 14px;
+}
+
+.btn-download img {
+    width: 26px;
+    height: 26px;
+}
+
+.download-buttons {
+    flex-direction: row;
+    gap: 18px;
+    margin-bottom: 36px;
+}
+
+.card {
+    padding: 28px;
+    border-radius: 18px;
+}
+
+.card .label { font-size: 15px; }
+.badge { font-size: 13px; padding: 4px 12px; }
+.btn { font-size: 15px; padding: 9px; border-radius: 9px; }
+
+.footer {
+    padding: 28px calc((100% - 1136px) / 2);
+}
+
+.download-text {
+    font-weight: 400;
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+a {
+    font-size: 22px;
+}
+
+.footer-inner {
+    padding-top: 5px;
+}
+
+.footer .logo {
+    font-size: 34px;
+}
+
+.section-divider {
+    padding: 0;
+}
+
+.divider-inner {
+    max-width: 1136px;
+    margin: 0 auto;
+    position: relative;
+    padding: 100px 0 150px;
+}
+
+.divider-inner .hero-title-top,
+.divider-inner .hero-title-bottom {
+    position: absolute;
+    font-size: 40px;
+    width: auto;
+}
+
+.divider-inner .hero-title-top {
+    left: 0;
+    text-align: left;
+}
+
+.divider-inner .hero-title-bottom {
+    right: 0;
+    text-align: right;
+}

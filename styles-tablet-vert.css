@@ -1,0 +1,224 @@
+body {
+    align-items: flex-start;
+    padding: 0;
+}
+
+.mobile-container {
+    max-width: 834px;
+    overflow-x: visible;
+    box-shadow: none;
+}
+
+.section {
+    padding: 80px 40px;
+}
+
+h2 {
+    font-size: 100px;
+    margin-bottom: 50px;
+}
+
+h3 {
+    font-size: 48px;
+    margin-bottom: 36px;
+}
+
+p {
+    font-size: 24px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.desktop-only {
+    display: none;
+}
+
+.header {
+    padding: 36px 40px;
+    background-color: #ffffff;
+}
+
+.nav {
+    font-size: 24px;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.logo {
+    font-size: 40px;
+}
+
+.hero-block {
+    background-color: #ffffff;
+    padding: 0 40px 80px;
+    text-align: center;
+}
+
+.hero-title-top,
+.hero-title-bottom {
+    font-size: 40px;
+}
+
+.hero-title-top {
+    text-align: left;
+}
+
+.hero-title-bottom {
+    text-align: right;
+}
+
+.logo-circle-purple,
+.logo-circle-white {
+    width: 464px;
+    height: 464px;
+    margin: 30px auto;
+}
+
+.logo-text,
+.logo-text-purple {
+    font-size: 224px;
+}
+
+.section-divider {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.arc-diagram-container {
+    height: 360px;
+    margin-top: 30px;
+}
+
+.arc-line {
+    width: 80px;
+    height: 300px;
+}
+
+.arc-points {
+    font-size: 24px;
+}
+
+.dot {
+    width: 20px;
+    height: 20px;
+}
+
+.item-1 { top: 10px;  left: 10px; }
+.item-2 { top: 90px;  left: 60px; }
+.item-3 { top: 180px; left: 65px; }
+.item-4 { top: 250px; left: 15px; }
+
+.ritual-card {
+    width: 220px;
+}
+
+.ritual-card.center {
+    width: 360px;
+}
+
+.ritual-cards {
+    height: 400px;
+}
+
+.challenge-arc-img {
+    padding-left: 30px;
+    height: 350px;
+}
+
+.challenge-nodes {
+    height: 350px;
+}
+
+.node-1, .node-5 { width: 40px; height: 40px; }
+.node-2, .node-4 { width: 64px; height: 64px; }
+.node-3          { width: 104px; height: 104px; }
+
+.node-1 { top: -5px;  left: 130px; }
+.node-2 { top: 30px;  left: 40px; }
+.node-3 { top: 120px; left: -5px; }
+.node-4 { top: 260px; left: 40px; }
+.node-5 { top: 320px; left: 130px; }
+
+.node {
+    transition: all 0.55s cubic-bezier(0.33, 0, 0.2, 1);
+}
+
+.challenge-cards {
+    right: 80px;
+    top: 70px;
+    width: 500px;
+}
+
+.call {
+    position: absolute;
+    object-fit: cover;
+    width: 100%;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.call.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.call-3 { top: 0; right: 0; }
+
+.avatar {
+    animation: avatarPulse 3s ease-in-out infinite;
+}
+
+.avatar:nth-child(2) { animation-delay: 0.5s; }
+.avatar:nth-child(3) { animation-delay: 1.0s; }
+.avatar:nth-child(4) { animation-delay: 1.5s; }
+.avatar:nth-child(5) { animation-delay: 2.0s; }
+.avatar:nth-child(6) { animation-delay: 2.5s; }
+.avatar:nth-child(7) { animation-delay: 3.0s; }
+
+@keyframes avatarPulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.15); }
+}
+
+.community-circle-container {
+    width: 360px;
+    height: 360px;
+}
+
+.main-circle-line {
+    border-width: 4px;
+}
+
+.av-1 { width: 90px;  height: 90px; }
+.av-2 { width: 80px;  height: 80px; }
+.av-3 { width: 68px;  height: 68px; }
+.av-4 { width: 90px;  height: 90px; }
+.av-5 { width: 68px;  height: 68px; }
+.av-6 { width: 80px;  height: 80px; }
+
+.download-text {
+    font-size: 22px;
+}
+
+.btn-download {
+    font-size: 24px;
+    padding: 14px;
+}
+
+.btn-download img {
+    width: 20px;
+    height: 20px;
+}
+
+a {
+    font-size: 20px;
+}
+
+.footer {
+    padding: 30px 40px;
+}
+
+.footer .logo {
+    font-size: 40px;
+}

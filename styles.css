@@ -1,0 +1,504 @@
+@import url('https://fonts.googleapis.com/css2?family=Marmelad&family=Montserrat+Alternates:wght@300;400;500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.custom-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: rgba(168, 86, 255, 0.85);
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    transition: background-color 0.15s ease, width 0.25s ease, height 0.25s ease;
+}
+
+.custom-cursor.on-purple {
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+.custom-cursor.moving {
+    width: 42px;
+    height: 42px;
+}
+
+@media (min-width: 1366px) {
+    body, body * {
+        cursor: none !important;
+    }
+}
+
+body {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mobile-container {
+    width: 100%;
+    max-width: 375px;
+    background-color: #ffffff;
+    overflow-x: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.section {
+    padding: 40px 20px;
+    text-align: left;
+}
+
+h2 {
+    font-family: 'Marmelad', serif;
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 56px;
+    text-align: left;
+}
+
+h3 {
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+p {
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+    opacity: 0.9;
+    text-align: left;
+}
+
+.section-white p {
+    color: #444444;
+}
+
+.section-purple {
+    background-color: rgba(168, 86, 255, 0.85);
+    color: #ffffff;
+}
+
+.section-white {
+    background-color: #ffffff;
+    color: rgba(168, 86, 255, 0.85);
+}
+
+.header {
+    padding: 20px;
+    text-align: left;
+    background-color: #ffffff;
+}
+
+.desktop-only {
+    display: none;
+}
+
+.hero-block {
+    background-color: #ffffff;
+    padding: 0 20px 40px;
+    text-align: center;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: 300;
+    color: #444444;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #444444;
+    padding-bottom: 4px;
+}
+
+.logo {
+    font-family: 'Marmelad', serif;
+    font-size: 24px;
+    font-weight: normal;
+    color: #444444;
+    margin-right: auto;
+}
+
+.hero-title-top, .hero-title-bottom {
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-size: 24px;
+    color: #444444;
+    letter-spacing: 1px;
+    text-align: left;
+}
+
+.section-purple .hero-title-top, .section-purple .hero-title-bottom {
+    color: #ffffff;
+}
+
+.hero-title-bottom {
+    text-align: right;
+}
+
+.logo-circle-purple {
+    width: 335px;
+    height: 335px;
+    background-color: rgba(168, 86, 255, 0.85);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+}
+
+.logo-circle-white {
+    width: 335px;
+    height: 335px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+}
+
+.logo-text {
+    font-family: 'Marmelad', serif;
+    color: #ffffff;
+    font-size: 160px;
+}
+
+.logo-text-purple {
+    font-family: 'Marmelad', serif;
+    color: rgba(168, 86, 255, 0.85);
+    font-size: 160px;
+}
+
+.section-divider {
+    padding: 60px 24px;
+    text-align: center;
+}
+
+.arc-diagram-container {
+    position: relative;
+    height: 240px;
+    margin-top: 20px;
+}
+
+.arc-reverse {
+    padding-left: 0;
+    padding-right: 70px;
+}
+
+.arc-line {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 67px;
+    height: 233px;
+}
+
+.arc-reverse .arc-line {
+    left: auto;
+    right: 0;
+}
+
+.arc-points {
+    position: relative;
+    height: 100%;
+    text-align: left;
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: 300;
+}
+
+.arc-reverse .arc-points {
+    text-align: right;
+}
+
+.arc-item {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.arc-reverse .arc-item {
+    flex-direction: row-reverse;
+}
+
+.dot {
+    width: 16px;
+    height: 16px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.section-white .dot {
+    background-color: rgba(168, 86, 255, 0.85);
+}
+
+.item-1 { top: 5px;   left: 5px; }
+.item-2 { top: 65px;  left: 48px; }
+.item-3 { top: 145px; left: 52px; }
+.item-4 { top: 210px; left: 10px; }
+
+.arc-reverse .item-1 { left: auto; right: 5px; }
+.arc-reverse .item-2 { left: auto; right: 48px; }
+.arc-reverse .item-3 { left: auto; right: 52px; }
+.arc-reverse .item-4 { left: auto; right: 10px; }
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e2d5ff;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(123, 66, 204, 0.05);
+    margin-top: 20px;
+}
+
+.ritual-cards {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    height: 280px;
+}
+
+.ritual-card {
+    width: 180px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.ritual-card.left {
+    position: absolute;
+    left: 0;
+    top: 10px;
+    z-index: 1;
+    opacity: 0.5;
+}
+
+.ritual-card.center {
+    position: relative;
+    z-index: 3;
+    width: 190px;
+    border-radius: 14px;
+}
+
+.ritual-card.right {
+    position: absolute;
+    right: 0;
+    top: 10px;
+    z-index: 2;
+    opacity: 0.5;
+}
+
+.challenges-diagram {
+    position: relative;
+    height: 290px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+}
+
+.challenge-arc-img {
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding-left: 40px;
+}
+
+.challenge-nodes {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 80px;
+    height: 100%;
+    z-index: 2;
+}
+
+.node img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.node {
+    position: absolute;
+    background: transparent;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: all 0.55s cubic-bezier(0.33, 0, 0.2, 1);
+}
+
+.node-1, .node-5 { width: 32px; height: 32px; }
+.node-2, .node-4 { width: 40px; height: 40px; }
+.node-3          { width: 72px; height: 72px; }
+
+.node-1 { top: -8px;   left: 125px; }
+.node-2 { top: 20px;  left: 60px; }
+.node-3 { top: 90px; left: 10px; }
+.node-4 { top: 200px; left: 60px; }
+.node-5 { top: 240px; left: 125px; }
+
+.challenge-cards {
+    position: absolute;
+    top: 80px;
+    width: 232px;
+}
+
+.call {
+    position: absolute;
+    object-fit: cover;
+    width: 100%;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.call.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.call-3 { top: 0; right: 0; }
+
+.avatar {
+    position: absolute;
+    border-radius: 50%;
+    background: #f1e8ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    animation: avatarPulse 3s ease-in-out infinite;
+}
+
+.avatar:nth-child(2) { animation-delay: 0.5s; }
+.avatar:nth-child(3) { animation-delay: 1.0s; }
+.avatar:nth-child(4) { animation-delay: 1.5s; }
+.avatar:nth-child(5) { animation-delay: 2.0s; }
+.avatar:nth-child(6) { animation-delay: 2.5s; }
+.avatar:nth-child(7) { animation-delay: 3.0s; }
+
+@keyframes avatarPulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.15); }
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.community-circle-container {
+    position: relative;
+    width: 260px;
+    height: 260px;
+    margin: 60px auto 10px;
+}
+
+.main-circle-line {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 4px solid rgba(168, 86, 255, 0.85);
+    border-radius: 50%;
+}
+
+.av-1 { width: 70px; height: 70px; }
+.av-2 { width: 62px; height: 62px; }
+.av-3 { width: 54px; height: 54px; }
+.av-4 { width: 70px; height: 70px; }
+.av-5 { width: 54px; height: 54px; }
+.av-6 { width: 62px; height: 62px; }
+
+.av-1 { top: 5%;  left: 50%;    transform: translate(-50%, -50%); }
+.av-2 { top: 27.5%; left: 89%; transform: translate(-50%, -50%); }
+.av-3 { top: 72.5%; left: 89%; transform: translate(-50%, -50%); }
+.av-4 { top: 95%; left: 50%;    transform: translate(-50%, -50%); }
+.av-5 { top: 72.5%; left: 11%; transform: translate(-50%, -50%); }
+.av-6 { top: 27.5%; left: 11%; transform: translate(-50%, -50%); }
+
+.footer {
+    background-color: rgba(168, 86, 255, 0.85);
+    color: #ffffff;
+    padding: 20px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid #ffffff;
+    padding-top: 4px;
+}
+
+.footer .logo {
+    font-family: 'Marmelad', serif;
+    font-size: 24px;
+    font-weight: normal;
+    color: #ffffff;
+}
+
+a {
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.download-text {
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 8px;
+    opacity: 0.9;
+}
+
+.download-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.btn-download {
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 20px;
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.btn-download img {
+    width: 16px;
+    height: 16px;
+}
+
+.btn-download:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
